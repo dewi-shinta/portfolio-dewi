@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <link rel="stylesheet" href="asset/style/style.css">
+</head>
+<body class="text-gray-200">
+
+    <div id="menuOverlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden"></div>
+
+    <div class="max-w-3xl mx-auto px-4 py-8">
+
+        <header class="sticky top-0 flex items-center justify-between mb-16 relative z-50">
+            <h1 class="text-2xl font-medium">Web Portfolio</h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#about" class="hover:text-sky-400 transition-colors">About</a>
+                <a href="#projects" class="hover:text-sky-400 transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-sky-400 transition-colors">Contact</a>
+            </nav>
+            <button id="menuBtn" class="md:hidden text-gray-200 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+            <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 h-full w-64 bg-[#0c0c0c] card z-50 p-6">
+                <button id="closeBtn" class="absolute top-6 right-6 text-gray-200">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+                <nav class="flex flex-col space-y-6 mt-16">
+                    <a href="#about" class="hover:text-sky-400 transition-colors">About</a>
+                    <a href="#projects" class="hover:text-sky-400 transition-colors">Projects</a>
+                    <a href="#contact" class="hover:text-sky-400 transition-colors">Contact</a>
+                </nav>
+            </div>
+        </header>
+              <section id="about" class="mb-20">
+                <div class="flex flex-col md:flex-row items-center justify-between">
+                    <div class="space-y-4 text-center md:text-left mb-8 md:mb-0">
+                        <h2 class="text-4xl md:text-5xl font-bold gradient-text">Dewi Shinta Maria</h2>
+                        <p class="text-gray-400 max-w-lg">
+                            menjadi software developer saat usia 23 tahun dan fokus pada pengembangan android menggunakan jetpack compose kotlin sebagai ui dan ktor untuk sisi server
+                        </p>
+                        <div class="flex flex-wrap gap-4 pt-4 justify-center md:justify-start">
+                            <a href="#"  class="flex items-center space-x-2 text-sky-400 hover:text-sky-300">
+                                <span>Instagram</span>
+                                <span class="text-xs bg-sky-400/10 px-2 py-1 rounded">50+</span>
+                            </a>
+                            <a href="#" class="text-sky-400 hover:text-sky-300">GitHub
+                                <span class="text-xs bg-sky-400/10 px-2 py-1 rounded">20+</span>
+                            </a>
+                            <a href="#" class="text-sky-400 hover:text-sky-300">Telegram
+                                <span class="text-xs bg-sky-400/10 px-2 py-1 rounded">22+</span>
+                            </a>
+                            <a href="#" target="_blank" class="text-sky-400 hover:text-sky-300">YouTube
+                                <span class="text-xs bg-sky-400/10 px-2 py-1 rounded">35+</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="sphere-container">
+                         <img src="./asset/img/image1.png" alt="myprofile" style="border-radius: 50%;">
+                    </div>
+                </div>
+            </section>
+    
+      
+            <section class="mb-20">
+                <h3 class="text-2xl font-medium mb-8">Skills</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">JavaScript</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=python" alt="Python" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Python</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=html" alt="HTML" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Html</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=css" alt="CSS" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Css</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">TypeScript</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Node.js</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">MongoDB</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Tailwind</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Bootstrap</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=electron" alt="Electron" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Electron</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=heroku" alt="Heroku" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Heroku</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=cloudflare" alt="Cloudflare" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Cloudflare</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=replit" alt="Replit" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Replit</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=discordjs" alt="Discord.js" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Discord.js</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=express" alt="Express" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Express</p>
+                    </div>
+                    <div class="card p-4 rounded-lg text-center">
+                        <img src="https://skillicons.dev/icons?i=materialui" alt="Materialui" class="mx-auto mb-2" />
+                        <p class="text-sm text-gray-400">Materialui</p>
+                    </div>
+                </div>
+            </section>
+    
+   
+            <section id="projects" class="mb-20">
+                <div class="flex justify-between items-center mb-8">
+                    <h3 class="text-2xl font-medium">Projects</h3>
+                    <a href="#" target="_blank" 
+                       class="text-sm text-sky-400 hover:text-sky-300">View All Projects →</a>
+                </div>
+                <div id="project" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                
+                      <div class="bg-slate-800 rounded-lg p-5 hover:bg-slate-700 transition">
+        <h4 class="text-lg font-semibold mb-2">Portfolio Website</h4>
+        <p class="text-sm text-slate-300 mb-4">
+           Website portofolio pribadi yang menampilkan profil, skill, dan project menggunakan desain modern dan responsif.
+        </p>
+        <div class="flex justify-between items-center text-sm">
+            <span class="text-sky-400">HTML • Tailwind</span>
+            <a href="#" target="_blank" class="text-sky-400 hover:underline">
+                View →
+            </a>
+        </div>
+    </div>
+<div class="bg-slate-800 rounded-lg p-5 hover:bg-slate-700 transition">
+        <h4 class="text-lg font-semibold mb-2">Todo App</h4>
+        <p class="text-sm text-slate-300 mb-4">
+       Aplikasi to-do sederhana untuk mencatat dan mengelola tugas harian dengan penyimpanan lokal di browser.
+        </p>
+        <div class="flex justify-between items-center text-sm">
+            <span class="text-sky-400">JavaScript</span>
+            <a href="#" class="text-sky-400 hover:underline">
+                View →
+            </a>
+        </div>
+    </div> <div class="bg-slate-800 rounded-lg p-5 hover:bg-slate-700 transition">
+        <h4 class="text-lg font-semibold mb-2">Weather App</h4>
+        <p class="text-sm text-slate-300 mb-4">
+        Aplikasi cuaca yang menampilkan informasi suhu dan kondisi cuaca berdasarkan data dari API publik.
+        </p>
+        <div class="flex justify-between items-center text-sm">
+            <span class="text-sky-400">API • JS</span>
+            <a href="#" class="text-sky-400 hover:underline">
+                View →
+            </a>
+        </div>
+    </div><div class="bg-slate-800 rounded-lg p-5 hover:bg-slate-700 transition">
+        <h4 class="text-lg font-semibold mb-2">Desain Grafis Android</h4>
+        <p class="text-sm text-slate-300 mb-4">
+      Desain grafis aplikasi Android menggunakan Jetpack Compose dengan pendekatan UI modern, responsif, dan berfokus pada pengalaman pengguna.
+        </p>
+        <div class="flex justify-between items-center text-sm">
+            <span class="text-sky-400">Android • Jetpack Compose</span>
+            <a href="#" target="_blank" class="text-sky-400 hover:underline">
+                View →
+            </a>
+        </div>
+    </div>
+                </div>
+            </section>
+    
+      
+            <section id="contact" class="mb-16">
+                <h3 class="text-2xl font-medium mb-8">Hubungi Saya</h3>
+                <div class="card p-8 rounded-lg text-center">
+                    <p class="text-gray-400 mb-4">Tertarik Mempelajari Pengembangan Perangkat LunaK Lebih Lanjut? Hubungi Saya</p>
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <a href="mailto:umutbayraktar55@hotmail.com" class="inline-block bg-sky-400 text-black px-6 py-2 rounded-lg hover:bg-sky-300 transition-colors">
+                            Email
+                        </a>
+                        <a href="#" class="inline-block bg-sky-400/10 text-sky-400 px-6 py-2 rounded-lg hover:bg-sky-400/20 transition-colors">
+                            Telegram
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <script src="asset/script/script.js"></script>
+     
+</body>
+</html>
